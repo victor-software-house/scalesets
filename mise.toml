@@ -25,7 +25,7 @@ includes = [
   """oci::ghcr.io/victor-software-house/tasks-specs@sha256:\
     9dbe200899e239236d98a88416e1c78fe60e7d06343bc40fa52665e8f7102f0e""",
   # template:check, template:off, and template:on, at actions main, 2026-11-26.
-  "git::https://github.com/victor-software-house/actions.git//tasks/template.toml?ref=e9cf7ef0da4f4a9a7a6f978f5dd54be0d0d539bc",
+  "git::https://github.com/victor-software-house/actions.git//tasks/template.toml?ref=1c7fb4ca1e0acfffa1af42cf289e7ccb74588bff",
   # The ver task the release workflow runs; it pins the verctl above.
   "git::https://github.com/victor-software-house/verctl.git//tasks/ver?ref=7db72ad530b35bda6d7217606b1308f54168b710",
 ]
